@@ -28,3 +28,5 @@ git commit -am "Моя новая модель держалки серво дл�
 ```bash
 git push origin andrew-models
 ```
+
+P.S. Лучшая [документация по работе с git/github](https://git-scm.com/book/ru/v2)
